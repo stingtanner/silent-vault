@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<g transform="translate(256 256) scale(.7) translate(-256 -256)">
+<defs>
+<linearGradient id="hood" x2="1" y2=".6"><stop stop-color="#42d5ed"/><stop offset=".4" stop-color="#155078"/><stop offset="1" stop-color="#071227"/></linearGradient>
+<linearGradient id="gold" x2=".3" y2="1"><stop stop-color="#ffffa6"/><stop offset="1" stop-color="#ff9111"/></linearGradient>
+</defs>
+<g transform="translate(256 251) scale(.71) translate(-786 -375)">
+<path fill="#060d20" stroke="#49eaff" stroke-width="10" d="M207 939L443 636L638 530L583 375L700 187Q773 98 911 207L1026 414L986 541L1105 619V970Z"/>
+<path fill="url(#hood)" d="M585 376L702 188Q778 102 907 205L1024 415L962 563L739 574Z"/>
+<path fill="#298eb8" d="M585 376L702 188L797 147L741 203Z"/>
+<path fill="#09162a" d="M588 375L744 201L888 293L969 471L907 379L756 259Z"/>
+<path fill="#030b18" d="M588 375L730 270L877 334L873 473L725 618L636 519Z"/>
+<path fill="#123653" d="M600 393L728 316L866 362L834 475L725 540L637 480Z"/>
+<path fill="url(#gold)" d="M602 397L726 345L855 376L809 430L697 403L627 440Z"/>
+<path fill="#fff5c3" d="M608 395L725 345L849 375L727 360Z"/>
+<path fill="#fffae2" d="M738 352L766 360L739 413L710 406Z"/>
+<path fill="#071126" d="M632 464L690 418L825 461L707 579Z"/>
+<path fill="#184360" d="M644 467L691 422L762 446L691 441Z"/>
+<path fill="#22516e" d="M823 584L949 297L996 406L956 517Z"/>
+<path fill="#102c48" d="M439 651L627 539L727 616L997 449L967 565L722 770Z"/>
+<path fill="#316481" d="M627 540L724 615L514 604Z"/>
+<path fill="#1e5775" d="M724 616L997 449L924 515L748 642Z"/>
+<path fill="url(#hood)" d="M240 925L446 641L543 596L767 712L975 541L1090 618L1090 932Z"/>
+<path fill="#071427" d="M334 921L493 661L638 671L762 786L918 610L1070 704L1100 939Z"/>
+<path fill="#163652" d="M490 661L589 672L443 913H354Z M781 827L916 624L952 647L834 852Z"/>
+<path fill="#051329" stroke="#49eaff" stroke-width="4" d="M563 694L606 704L573 763L528 751Z"/>
+<path stroke="#50eafb" stroke-width="6" d="M566 709L583 713M557 724L575 728"/>
+</g>
+</g>
+</svg>
